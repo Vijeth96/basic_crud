@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link href="/css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Instagram Posts</h1>
+    <ul>
+        <% for(let post of posts ) {%>
+        <li class = "post">
+            <h3><%= post.userid %></h3>
+            <img src= "<%= post.images %>">
+            <p><%= post.content %></p>
+            <form method="get" action="/posts/<%= post.userid %>">
+                <button>View in detail</button>
+            </form>
+        </li>
+        <% } %>
+    </ul>
+    <a href="http://localhost:3000/posts/new">Create a new Post</a>
+</body>
+</html>
+
+
+
+

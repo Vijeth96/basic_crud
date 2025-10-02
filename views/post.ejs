@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="post">
+        <h2><%= post.userid %></h2>
+        <img src = "<%= post.images %>">
+        <p><%= post.content %></p>
+        <form method = "get" action="/modification/<%= post.userid %>">
+            <button>Edit the post</button>
+        </form>
+        <form method = "post" action="/posts?_method=delete">
+            <input type = "hidden" name="userid" value = <%= post.userid %> >
+            <button>Delete the post</button>
+        </form>
+    </div>
+</body>
+</html>

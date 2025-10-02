@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Post</title>
+</head>
+<body>
+  <h1>Edit Post</h1>
+
+  <!-- PATCH request via method-override -->
+  <form method="POST" action="/posts?_method=PATCH">
+  <!-- Hidden unique ID -->
+  <input type="hidden" name="userid" value="<%= post.userid %>">
+
+  <!-- Editable content -->
+  <textarea name="content" rows="10" cols="30"><%= post.content %></textarea>
+
+  <!-- Editable image path -->
+  <input type="text" name="images" value="<%= post.images %>">
+
+  <button type="submit">Submit</button>
+</form>
+
+
+</body>
+</html>

@@ -1,0 +1,7 @@
+.post {
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    width : 50%;
+    margin-top: 3px;
+}
